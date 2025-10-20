@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ROOMS Hotel Management System - Download</title>
+  <meta name="description" content="Download ROOMS Offline Hotel Management System for Windows and Android. Multi-cashier offline practice PMS." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <meta name="color-scheme" content="light dark" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container flex between center-v">
+      <div class="brand">
+        <div class="logo-circle" aria-label="ROOMS Logo">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="logo-icon">
+            <rect x="3" y="8" width="18" height="12" rx="2"/>
+            <path d="M7 8V6a5 5 0 0 1 10 0v2"/>
+            <path d="M9 13h6"/>
+            <path d="M11.5 13v3"/>
+          </svg>
+        </div>
+        <span class="brand-name">ROOMS PMS</span>
+      </div>
+      <nav class="nav">
+        <a href="#download">Download</a>
+        <a href="#features">Features</a>
+        <a href="#faq">FAQ</a>
+        <button id="themeToggle" aria-label="Toggle theme" class="ghost-btn theme-btn" data-theme-icon="dark">
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 0 1 11.21 3 7 7 0 1 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" hidden>
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="download">
+      <div class="bg-animated" aria-hidden="true"></div>
+      <div class="container grid-2">
+        <div class="hero-text">
+            <h1 data-reveal>ROOMS Offline Hotel Management System</h1>
+          <p class="lead">Practice hotel front office operations, reservations, cashiering, housekeeping, and reporting completely offline. Multi-cashier local isolation built-in.</p>
+          <div class="download-group">
+              <button id="primaryDownload" class="primary-btn big with-ripple" data-platform="auto" data-progress-btn>
+                <span class="btn-label">Download</span>
+                <span class="progress-bar" aria-hidden="true"></span>
+              </button>
+            <div class="alt-links">
+              <a id="winLink" href="#" data-filename="Hotel Management System v3.exe" class="alt-dl">Windows (Installer)</a>
+              <a id="androidLink" href="#" data-filename="app-debug.apk" class="alt-dl">Android (APK)</a>
+            </div>
+            <small class="hash-note">Verify integrity with SHA-256 checksums below.</small>
+          </div>
+        </div>
+          <div class="hero-media card glass" data-reveal data-delay="120" id="heroCarousel">
+            <div class="screenshot-stack" id="heroSkeletons">
+              <div class="screenshot-skeleton layer l1">Preparing UI…</div>
+              <div class="screenshot-skeleton layer l2"></div>
+              <div class="screenshot-skeleton layer l3"></div>
+            </div>
+            <img id="heroShot" src="" alt="ROOMS Dashboard Preview" loading="lazy" hidden />
+            <button class="carousel-nav prev" aria-label="Previous screenshot" hidden>&lt;</button>
+            <button class="carousel-nav next" aria-label="Next screenshot" hidden>&gt;</button>
+            <div class="carousel-dots" id="carouselDots" hidden></div>
+          </div>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="container">
+        <h2>Key Features</h2>
+        <div class="feature-grid">
+          <div class="f-card">
+              <h3 data-reveal>Offline First</h3>
+            <p>All data stored locally per cashier name. No internet required once installed.</p>
+          </div>
+            <div class="f-card" data-tilt data-reveal>
+            <h3>Multi-Module</h3>
+            <p>Reservations, Front Desk, Rooms, Cashiering, Reports – simulated workflows.</p>
+          </div>
+            <div class="f-card" data-tilt data-reveal data-delay="60">
+            <h3>Sample Data</h3>
+            <p>Preloaded sample rooms, bookings, and guests for instant practice.</p>
+          </div>
+            <div class="f-card" data-tilt data-reveal data-delay="120">
+            <h3>Per-Cashier Isolation</h3>
+            <p>Each cashier login uses isolated localStorage keys – clean training environment.</p>
+          </div>
+            <div class="f-card" data-tilt data-reveal data-delay="180">
+            <h3>Lightweight</h3>
+            <p>No server dependency. Launch and learn immediately.</p>
+          </div>
+            <div class="f-card" data-tilt data-reveal data-delay="240">
+            <h3>Modern UI</h3>
+            <p>Mobile friendly interface with responsive components.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+      <section class="platforms" id="platforms">
+        <div class="container">
+          <h2 data-reveal>Choose Your Platform</h2>
+          <div class="platform-grid">
+            <div class="platform-card" data-reveal data-tilt>
+              <div class="p-header">
+                <h3>Windows</h3>
+                <span class="tag">EXE</span>
+              </div>
+              <p class="p-desc">Standard installer (.exe). Guides you through setup, then creates shortcuts.</p>
+              <ol class="steps">
+                <li>Download installer</li>
+                <li>Run <code>ROOMS-Setup.exe</code></li>
+                <li>Launch ROOMS from Start Menu</li>
+              </ol>
+              <button class="mini-btn" data-open='windows'>Show Commands</button>
+              <pre class="cmd" data-panel='windows' hidden><code>REM (Optional) Verify hash then run installer (PowerShell)
+Get-FileHash .\"Hotel Management System v3.exe" -Algorithm SHA256
+Start-Process .\"Hotel Management System v3.exe"</code></pre>
+            </div>
+            <div class="platform-card" data-reveal data-tilt data-delay="90">
+              <div class="p-header">
+                <h3>Android</h3>
+                <span class="tag">APK</span>
+              </div>
+              <p class="p-desc">Direct APK for sideload. Works fully offline after install.</p>
+              <ol class="steps">
+                <li>Download APK</li>
+                <li>Approve install from source</li>
+                <li>Launch ROOMS</li>
+              </ol>
+              <button class="mini-btn" data-open='android'>Show ADB</button>
+              <pre class="cmd" data-panel='android' hidden><code># Optional (USB debugging)
+  adb install app-debug.apk
+  adb shell monkey -p com.hotel.rooms 1</code></pre>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    <section class="integrity card" id="integrity">
+      <div class="container">
+          <h2 data-reveal>Downloads & Checksums</h2>
+        <table class="checksum-table">
+          <thead>
+            <tr><th>Platform / File</th><th>Version</th><th>SHA-256</th><th>Copy</th></tr>
+          </thead>
+          <tbody id="checksumBody">
+            <tr>
+              <td>Windows Installer</td>
+              <td id="winVersion">v1.0</td>
+              <td class="mono" id="winHash">(set after release)</td>
+              <td><button class="copy-btn" data-target="winHash">Copy</button></td>
+            </tr>
+            <tr>
+              <td>Android APK</td>
+              <td id="apkVersion">v1.3</td>
+              <td class="mono" id="apkHash">(set after release)</td>
+              <td><button class="copy-btn" data-target="apkHash">Copy</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="changelog" id="changelog">
+      <div class="container">
+        <h2 data-reveal>Recent Updates</h2>
+        <details class="chg" open data-reveal>
+          <summary><strong>v1.3</strong> – Android offline cashier isolation</summary>
+          <ul>
+            <li>Added simple cashier login/register (name + PIN)</li>
+            <li>Per-cashier data segregation in local storage</li>
+            <li>Refined mobile UI tap targets</li>
+          </ul>
+        </details>
+        <details class="chg" data-reveal data-delay="60">
+          <summary><strong>v1.2</strong> – Payment column fixes & optimization</summary>
+          <ul>
+            <li>Resolved payment reporting inconsistencies</li>
+            <li>Improved room status refresh logic</li>
+          </ul>
+        </details>
+        <details class="chg" data-reveal data-delay="120">
+          <summary><strong>v1.1</strong> – UI polish & housekeeping module tweaks</summary>
+          <ul>
+            <li>New design tokens & gradient accents</li>
+            <li>Housekeeping status transitions simplified</li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="container">
+          <h2 data-reveal>Frequently Asked Questions</h2>
+          <details open>
+            <summary>How do I install the Windows version?</summary>
+            <p>Download the ZIP, extract, and run the launcher (Start-Hotel-App.bat or equivalent). No admin rights required.</p>
+          </details>
+          <details>
+            <summary>How do I install the Android APK?</summary>
+            <p>Enable "Install unknown apps" on your device, download the APK, tap to install.</p>
+          </details>
+          <details>
+            <summary>Is internet required?</summary>
+            <p>No. Everything runs locally and data is stored per cashier in localStorage.</p>
+          </details>
+          <details>
+            <summary>Can I reset data?</summary>
+            <p>Log out, switch cashier name, or clear site storage from the app settings (future option) to start fresh.</p>
+          </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container small center-text">
+      <p>ROOMS Hotel Management System • Offline Training Platform</p>
+      
+      <div class="credits" style="margin-top:14px; line-height:1.45">
+        <span class="credit-pill" data-animate-credit id="creditPill">
+          <span class="badge">Capstone Team</span>
+          <strong class="gradient">Crafted with Focus</strong>
+          <span class="sep">by</span>
+          <span class="dev first">Diego&nbsp;Aquino</span>
+          <span class="sep">&</span>
+          <span class="dev second">Jaypee&nbsp;Villacora</span>
+        </span>
+        <div class="capstone-box" data-animate-capstone>
+          <h6>Capstone Project Title</h6>
+          <div class="title-line">
+            <span class="brand-frag"><span class="r-acronym"><span>R</span><span>O</span><span>O</span><span>M</span><span>S</span></span></span> : RESERVATION, OPERATION, AND ORGANIZED HOTEL MANAGEMENT SYSTEM – EDUCATIONAL TRAINING TOOL
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Lightweight intersection observer to reveal footer animations
+    (function(){
+      const reveal = (sel, shownClass='shown') => {
+        const els = document.querySelectorAll(sel);
+        if(!('IntersectionObserver' in window)) { els.forEach(e=>e.classList.add(shownClass)); return; }
+        const io = new IntersectionObserver(entries => {
+          entries.forEach(en => { if(en.isIntersecting){ en.target.classList.add(shownClass); io.unobserve(en.target);} });
+        }, { threshold:.2 });
+        els.forEach(e=>io.observe(e));
+      };
+      reveal('.credits [data-animate-credit]');
+      reveal('.capstone-box [data-animate-capstone]');
+
+      // Optional particles effect for the credit pill (lightweight, few nodes)
+      const pill = document.getElementById('creditPill');
+      if(pill){
+        const enableParticles = true; // flip to false to disable
+        if(enableParticles){
+          pill.classList.add('particles');
+          for(let i=0;i<6;i++){
+            const d=document.createElement('span');
+            d.className='dot';
+            d.style.left=(Math.random()*100)+'%';
+            d.style.bottom='-10px';
+            d.style.animationDelay=(Math.random()*6)+'s';
+            d.style.animationDuration=(7+Math.random()*4)+'s';
+            pill.appendChild(d);
+          }
+        }
+      }
+    })();
+  </script>
+</body>
+</html>
